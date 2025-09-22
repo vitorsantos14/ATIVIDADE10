@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculadora">
+    <h1>Calculadora Web</h1>
+
+    <input type="number" id="numero1" placeholder="Digite o Número 1">
+    <input type="number" id="numero2" placeholder="Digite o Número 2">
+
+    <div class="botoes">
+      <button onclick="calcular('soma')">Soma</button>
+      <button onclick="calcular('subtracao')">Subtração</button>
+      <button onclick="calcular('multiplicacao')">Multiplicação</button>
+      <button onclick="calcular('divisao')">Divisão</button>
+      <button onclick="calcular('potencia')">Potência</button>
+      <button onclick="calcular('resto')">Resto da Divisão</button>
+    </div>
+
+    <p id="resultado"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
